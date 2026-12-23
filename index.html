@@ -556,7 +556,7 @@ const AR=r=>`<svg viewBox="0 0 24 24"><path d="${r?'M8 4l9 8-9 8z':'M16 4l-9 8 9
 
 /* ---------- 2. ¿Dónde está? ---------- */
 function gDonde(st){
- const ask=()=>{G.lock=0;const p=pool(),t=rnd(p.filter(x=>x!==G.last));G.last=t;const n=Math.min(p.length,S.set==='vocales'?3:4);
+ const ask=()=>{G.lock=0;const p=AB,t=rnd(p.filter(x=>x!==G.last));G.last=t;const n=4;
   const o=shuf([t,...shuf(p.filter(x=>x!==t)).slice(0,n-1)]);
   st.innerHTML=`<p class="q">¿Dónde está la ${t.n}?</p>`;
   opts(st,o,x=>`<button class="opt A" style="--c:${col(AB.indexOf(x))}">${C1(x.l)}</button>`).forEach((b,k)=>b.onclick=()=>{if(G.lock)return;const x=o[k];

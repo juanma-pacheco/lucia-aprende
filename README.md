@@ -20,7 +20,7 @@ Está hecha en un único archivo `index.html` con HTML, CSS y JavaScript puros: 
 | **Contar** | Contar hasta 20 objetos (dinosaurios incluidos) tocándolos y elegir cuántos hay |
 | **Colores y formas** | Diez colores y cinco formas |
 | **Memoria** | Parejas de letras, números o 8 tipos de dinosaurio, en tres niveles |
-| **Dibujar** | *Dibujo mágico*: se repasa la silueta parte a parte y el propio dibujo cobra vida, con música. *Unir puntos*: 13 figuras de hasta 20 puntos, dinosaurio incluido. *Colorear*: 10 dibujos (el niño o la niña, dinosaurios, mandalas…) con brocha o bote de pintura |
+| **Dibujar** | *Dibujo mágico*: se repasa la silueta parte a parte y el propio dibujo cobra vida en una pantalla de juego, donde sigue el dedo y tiene tres botones de acción (saltar, bailar, rugir, despegar…). *Unir puntos*: 13 figuras de hasta 20 puntos, dinosaurio incluido. *Colorear*: 10 dibujos (el niño o la niña, dinosaurios, mandalas…) con brocha o bote de pintura |
 | **Nube** | Una gatita a la que se le arrastran los regalos que se ganan al dibujar: come, juega, baila, vuela, toca música o se va a dormir |
 
 Cada acierto da una estrella, y cada 5 estrellas se consigue una pegatina para el álbum. Equivocarse no quita estrellas: solo da una pista.

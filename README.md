@@ -22,7 +22,7 @@ It is a single `index.html` file written in plain HTML, CSS and JavaScript: no f
 | **Contar** (Counting) | Tapping up to 20 objects, dinosaurs included, and choosing how many there are |
 | **Colores y formas** (Colours and shapes) | Ten colours and five shapes |
 | **Memoria** (Memory) | Matching pairs of letters, numbers or 8 kinds of dinosaur, at three levels |
-| **Dibujar** (Drawing) | *Magic drawing*: trace an outline part by part and your own drawing comes to life on a play screen, where it follows your finger and has three action buttons (jump, dance, roar, take off…). *Join the dots*: 13 figures with up to 20 dots, including a dinosaur. *Colouring*: 10 pictures (the child, dinosaurs, mandalas…) with a brush or paint bucket |
+| **Dibujar** (Drawing) | *Magic drawing*: pick one of 14 pictures (cat, dog, rabbit, unicorn, two dinosaurs, turtle, owl, butterfly, fish, octopus, car, rocket and helicopter) and trace it part by part. Your own drawing then comes to life on a play screen, where it follows your finger and has three action buttons of its own (jump, dance, roar, take off…). *Join the dots*: 13 figures with up to 20 dots, including a dinosaur. *Colouring*: 10 pictures (the child, dinosaurs, mandalas…) with a brush or paint bucket |
 | **Nube** | A kitten who receives the gifts earned by drawing. Drag one to her and she eats, plays, dances, flies, makes music or goes to sleep |
 
 Each correct answer earns a star, and every 5 stars unlock a sticker for the album. Mistakes never take stars away; they only give a hint.
@@ -55,6 +55,7 @@ Open `index.html` in a modern browser (Chrome, Safari, Edge or Firefox) on a pho
 - **Voice:** the browser's speech synthesis (Web Speech API). It prefers an `es-ES` voice, which can be changed in the parents' area.
 - **Sound effects and music:** generated with the Web Audio API (meows, roars, a song…); there are no audio files.
 - **Graphics:** the characters, dinosaurs, colouring pictures and join-the-dots figures are SVG and Canvas written in the code itself; there are no external images.
+- **Magic drawing animation:** a small puppet engine written from scratch bends the child's own strokes over a skeleton in real time, with springs, inertia, gravity and legs that step. No physics library.
 - **Tracing and colouring:** Canvas 2D, with flood fill for the paint bucket and control points to check the tracing.
 - **Fonts:** [Fredoka](https://fonts.google.com/specimen/Fredoka) and [Andika](https://fonts.google.com/specimen/Andika), loaded from Google Fonts. Andika is designed for people learning to read: its "a" and "g" have the shapes taught at school.
 - **Progress:** stars, gifts, settings and coloured pictures are saved separately for each player in the browser's `localStorage`. They stay on that device and in that browser, and nothing is sent to a server.

@@ -22,7 +22,7 @@ Está hecha en un único archivo `index.html` con HTML, CSS y JavaScript puros: 
 | **Contar** | Contar hasta 20 objetos (dinosaurios incluidos) tocándolos y elegir cuántos hay |
 | **Colores y formas** | Diez colores y cinco formas |
 | **Memoria** | Parejas de letras, números o 8 tipos de dinosaurio, en tres niveles |
-| **Dibujar** | *Dibujo mágico*: se repasa la silueta parte a parte y el propio dibujo cobra vida en una pantalla de juego, donde sigue el dedo y tiene tres botones de acción (saltar, bailar, rugir, despegar…). *Unir puntos*: 13 figuras de hasta 20 puntos, dinosaurio incluido. *Colorear*: 10 dibujos (el niño o la niña, dinosaurios, mandalas…) con brocha o bote de pintura |
+| **Dibujar** | *Dibujo mágico*: se elige uno de 14 dibujos (gato, perro, conejo, unicornio, dos dinosaurios, tortuga, búho, mariposa, pez, pulpo, coche, cohete y helicóptero) y se repasa parte a parte. El propio dibujo cobra vida en una pantalla de juego, donde sigue el dedo y tiene tres botones de acción propios (saltar, bailar, rugir, despegar…). *Unir puntos*: 13 figuras de hasta 20 puntos, dinosaurio incluido. *Colorear*: 10 dibujos (el niño o la niña, dinosaurios, mandalas…) con brocha o bote de pintura |
 | **Nube** | Una gatita a la que se le arrastran los regalos que se ganan al dibujar: come, juega, baila, vuela, toca música o se va a dormir |
 
 Cada acierto da una estrella, y cada 5 estrellas se consigue una pegatina para el álbum. Equivocarse no quita estrellas: solo da una pista.
@@ -55,6 +55,7 @@ Abre `index.html` en un navegador moderno (Chrome, Safari, Edge o Firefox), en e
 - **Voz:** síntesis de voz del navegador (Web Speech API). Usa preferentemente una voz `es-ES`, que se puede cambiar en la zona de padres.
 - **Efectos de sonido y música:** generados con la Web Audio API (maullidos, rugidos, canción…); no hay archivos de audio.
 - **Gráficos:** los personajes, los dinosaurios, los dibujos para colorear y las figuras de unir puntos son SVG y Canvas escritos en el propio código; no hay imágenes externas.
+- **Animación del Dibujo mágico:** un pequeño motor de marionetas hecho desde cero dobla en tiempo real los propios trazos del niño sobre un esqueleto, con muelles, inercia, gravedad y patas que pisan. Sin librerías de físicas.
 - **Trazado y coloreado:** Canvas 2D con relleno por zonas (bote de pintura) y comprobación del trazado mediante puntos de control.
 - **Tipografías:** [Fredoka](https://fonts.google.com/specimen/Fredoka) y [Andika](https://fonts.google.com/specimen/Andika), cargadas desde Google Fonts. Andika está diseñada para aprender a leer: su «a» y su «g» son las que se enseñan en el colegio.
 - **Progreso:** estrellas, regalos, ajustes y dibujos coloreados se guardan, por separado para cada jugador, en el `localStorage` del navegador. Se quedan en ese dispositivo y ese navegador, y no se envía nada a ningún servidor.

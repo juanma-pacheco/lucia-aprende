@@ -1,67 +1,73 @@
 # Lucía aprende
 
-App web infantil y gratuita para aprender a leer en castellano, pensada para niños y niñas de unos 3 años. Todo funciona con voz, así que no hace falta saber leer para jugar.
+**English** · [Español](README.es.md)
 
-Al abrirla se elige quién juega: **Lucía** o **Lucas**. Cada uno tiene su propio dibujo, su nombre y su progreso (estrellas, pegatinas, regalos y dibujos coloreados). Para cambiar de jugador, toca su dibujo en la pantalla de inicio.
+*Lucía aprende* ("Lucía learns") is a free web app that helps children of around 3 learn to read in Spanish. Everything is spoken aloud, so they don't need to be able to read to play. The app itself is entirely in Spanish.
 
-Está hecha en un único archivo `index.html` con HTML, CSS y JavaScript puros: sin frameworks, sin dependencias y sin paso de compilación.
+When it opens, you choose who is playing: **Lucía** or **Lucas**. Each has their own drawing, name and progress (stars, stickers, gifts and coloured pictures). To switch player, tap their drawing on the home screen.
 
-## Juegos
+It is a single `index.html` file written in plain HTML, CSS and JavaScript: no frameworks, no dependencies and no build step.
 
-| Juego | Qué practica |
+## Games
+
+| Game | What it practises |
 |---|---|
-| **Las letras** | Las 27 letras del abecedario (ñ incluida) con un dibujo y una palabra de ejemplo (D de dinosaurio) |
-| **¿Dónde está?** | Reconocer una letra al oír su nombre |
-| **¿Por qué letra empieza?** | Relacionar una letra con palabras que empiezan por ella |
-| **Escribir** | Repasar todo el abecedario y los números del 0 al 20 con el dedo; comprueba que se ha repasado entera |
-| **Sílabas** | Sílabas directas (ma, me, mi, mo, mu…) con diez consonantes, en modo aprender o jugar |
-| **Palabras** | Formar palabras de 2 y 3 sílabas (GA-TO, PE-LO-TA…) |
-| **Números** | Del 0 al 20, con puntos para contar, en modo aprender o jugar |
-| **Contar** | Contar hasta 20 objetos (dinosaurios incluidos) tocándolos y elegir cuántos hay |
-| **Colores y formas** | Diez colores y cinco formas |
-| **Memoria** | Parejas de letras, números o 8 tipos de dinosaurio, en tres niveles |
-| **Dibujar** | *Dibujo mágico*: se repasa la silueta parte a parte y el propio dibujo cobra vida en una pantalla de juego, donde sigue el dedo y tiene tres botones de acción (saltar, bailar, rugir, despegar…). *Unir puntos*: 13 figuras de hasta 20 puntos, dinosaurio incluido. *Colorear*: 10 dibujos (el niño o la niña, dinosaurios, mandalas…) con brocha o bote de pintura |
-| **Nube** | Una gatita a la que se le arrastran los regalos que se ganan al dibujar: come, juega, baila, vuela, toca música o se va a dormir |
+| **Las letras** (Letters) | All 27 letters of the Spanish alphabet, including ñ, each with a picture and an example word (D for *dinosaurio*) |
+| **¿Dónde está?** (Where is it?) | Recognising a letter from its spoken name |
+| **¿Por qué letra empieza?** (What letter does it start with?) | Matching a letter to words that begin with it |
+| **Escribir** (Writing) | Tracing the whole alphabet and the numbers 0 to 20 with a finger; the app checks that the whole shape has been traced |
+| **Sílabas** (Syllables) | Simple syllables (ma, me, mi, mo, mu…) with ten consonants, in learn or play mode |
+| **Palabras** (Words) | Building words of 2 and 3 syllables (GA-TO, PE-LO-TA…) |
+| **Números** (Numbers) | 0 to 20, with dots to count, in learn or play mode |
+| **Contar** (Counting) | Tapping up to 20 objects, dinosaurs included, and choosing how many there are |
+| **Colores y formas** (Colours and shapes) | Ten colours and five shapes |
+| **Memoria** (Memory) | Matching pairs of letters, numbers or 8 kinds of dinosaur, at three levels |
+| **Dibujar** (Drawing) | *Magic drawing*: trace an outline part by part and your own drawing comes to life on a play screen, where it follows your finger and has three action buttons (jump, dance, roar, take off…). *Join the dots*: 13 figures with up to 20 dots, including a dinosaur. *Colouring*: 10 pictures (the child, dinosaurs, mandalas…) with a brush or paint bucket |
+| **Nube** | A kitten who receives the gifts earned by drawing. Drag one to her and she eats, plays, dances, flies, makes music or goes to sleep |
 
-Cada acierto da una estrella, y cada 5 estrellas se consigue una pegatina para el álbum. Equivocarse no quita estrellas: solo da una pista.
+Each correct answer earns a star, and every 5 stars unlock a sticker for the album. Mistakes never take stars away; they only give a hint.
 
-## Zona de padres
+## Parents' area
 
-Se abre manteniendo pulsado el engranaje de la pantalla de inicio durante 2 segundos. Permite:
+Press and hold the gear on the home screen for 2 seconds to open it. There you can:
 
-- Cambiar el nombre con el que saluda la app (cada perfil tiene sus propios ajustes).
-- Elegir letras en mayúsculas, minúsculas o las dos.
-- Elegir qué letras se practican: solo vocales, vocales + M P L S T N o todo el abecedario.
-- Elegir hasta qué número se practica: 5, 10 o 20.
-- Elegir la voz y su velocidad, y activar o quitar los efectos de sonido.
-- Poner un límite de tiempo de juego (10, 15 o 20 minutos).
-- Borrar el progreso.
+- Change the name the app uses to greet the child (each profile has its own settings).
+- Show letters in upper case, lower case or both.
+- Choose which letters to practise: vowels only, vowels + M P L S T N, or the whole alphabet. This affects *¿Por qué letra empieza?*, *Palabras* and *Memoria*; the other games always use their full set of letters.
+- Choose the highest number to practise: 5, 10 or 20.
+- Choose the voice and its speed, and turn sound effects on or off.
+- Set a time limit for playing (10, 15 or 20 minutes).
+- Reset progress.
 
-## Cómo usarla
+## Getting started
 
-Abre `index.html` en un navegador moderno (Chrome, Safari, Edge o Firefox), en el móvil, la tableta o el ordenador.
+Open `index.html` in a modern browser (Chrome, Safari, Edge or Firefox) on a phone, tablet or computer.
 
-### Publicarla con GitHub Pages
+### Publishing with GitHub Pages
 
-1. Sube `index.html`, `favicon.ico` y `apple-touch-icon.png` a la raíz del repositorio.
-2. Ve a **Settings → Pages** y, en *Branch*, elige `main` y la carpeta `/ (root)`.
-3. En un par de minutos estará disponible en `https://<tu-usuario>.github.io/<nombre-del-repo>/`.
-4. En el móvil, abre esa dirección y usa **Añadir a pantalla de inicio** para abrirla como una app.
+1. Put `index.html`, `favicon.ico` and `apple-touch-icon.png` in the root of the repository.
+2. Go to **Settings → Pages** and, under *Branch*, choose `main` and the `/ (root)` folder.
+3. After a couple of minutes it will be available at `https://<your-username>.github.io/<repository-name>/`.
+4. On a phone, open that address and use **Add to Home Screen** to launch it like an app.
 
-## Tecnología
+## Technology
 
-- **Voz:** síntesis de voz del navegador (Web Speech API). Usa preferentemente una voz `es-ES`, que se puede cambiar en la zona de padres.
-- **Efectos de sonido y música:** generados con la Web Audio API (maullidos, rugidos, canción…); no hay archivos de audio.
-- **Gráficos:** los personajes, los dinosaurios, los dibujos para colorear y las figuras de unir puntos son SVG y Canvas escritos en el propio código; no hay imágenes externas.
-- **Trazado y coloreado:** Canvas 2D con relleno por zonas (bote de pintura) y comprobación del trazado mediante puntos de control.
-- **Tipografías:** [Fredoka](https://fonts.google.com/specimen/Fredoka) y [Andika](https://fonts.google.com/specimen/Andika), cargadas desde Google Fonts. Andika está diseñada para aprender a leer: su «a» y su «g» son las que se enseñan en el colegio.
-- **Progreso:** estrellas, regalos, ajustes y dibujos coloreados se guardan, por separado para cada jugador, en el `localStorage` del navegador. Se quedan en ese dispositivo y ese navegador, y no se envía nada a ningún servidor.
+- **Voice:** the browser's speech synthesis (Web Speech API). It prefers an `es-ES` voice, which can be changed in the parents' area.
+- **Sound effects and music:** generated with the Web Audio API (meows, roars, a song…); there are no audio files.
+- **Graphics:** the characters, dinosaurs, colouring pictures and join-the-dots figures are SVG and Canvas written in the code itself; there are no external images.
+- **Tracing and colouring:** Canvas 2D, with flood fill for the paint bucket and control points to check the tracing.
+- **Fonts:** [Fredoka](https://fonts.google.com/specimen/Fredoka) and [Andika](https://fonts.google.com/specimen/Andika), loaded from Google Fonts. Andika is designed for people learning to read: its "a" and "g" have the shapes taught at school.
+- **Progress:** stars, gifts, settings and coloured pictures are saved separately for each player in the browser's `localStorage`. They stay on that device and in that browser, and nothing is sent to a server.
 
-## Requisitos y problemas habituales
+## Requirements and troubleshooting
 
-- **No se oye la voz:** sube el volumen y quita el modo silencio. Si el dispositivo no tiene ninguna voz en español, instala una desde sus ajustes de voz o accesibilidad.
-- **Sin conexión:** la app funciona sin internet, pero entonces usa tipografías de reserva.
+- **No voice:** turn up the volume and switch off silent mode. If the device has no Spanish voice, install one from its speech or accessibility settings.
+- **Offline:** if you download `index.html` and open it on the device, it works without an internet connection, using fallback fonts.
 
-## Privacidad
+## Privacy
 
-La app no recoge datos ni usa cookies ni analítica. Lo único que se guarda es el progreso, y solo en el propio navegador.
+The app collects no data and uses no cookies or analytics. The only thing it saves is progress, and only in the browser itself. The only external connection in the code is loading the fonts from Google Fonts.
+
+## Licence
+
+[Apache 2.0](LICENSE)

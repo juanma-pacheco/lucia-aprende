@@ -4,7 +4,7 @@
 
 App web infantil y gratuita para aprender a leer en castellano, pensada para niños y niñas de unos 3 años. Todo funciona con voz, así que no hace falta saber leer para jugar.
 
-Al abrirla se elige quién juega: **Lucía** o **Lucas**. Cada uno tiene su propio dibujo, su nombre y su progreso (estrellas, pegatinas, regalos y dibujos coloreados). Para cambiar de jugador, toca su dibujo en la pantalla de inicio.
+Al abrirla se elige quién juega: **Lucía** o **Lucas**. Cada uno tiene su propio dibujo, su nombre y su progreso (estrellas, regalos y dibujos coloreados). Para cambiar de jugador, toca su dibujo en la pantalla de inicio.
 
 Está hecha en un único archivo `index.html` con HTML, CSS y JavaScript puros: sin frameworks, sin dependencias y sin paso de compilación.
 
@@ -23,9 +23,9 @@ Está hecha en un único archivo `index.html` con HTML, CSS y JavaScript puros: 
 | **Colores y formas** | Diez colores y cinco formas |
 | **Memoria** | Parejas de letras, números o 8 tipos de dinosaurio, en tres niveles |
 | **Dibujar** | *Dibujo mágico*: se elige uno de 14 dibujos (gato, perro, conejo, unicornio, dos dinosaurios, tortuga, búho, mariposa, pez, pulpo, coche, cohete y helicóptero) y se repasa parte a parte. El propio dibujo cobra vida en una pantalla de juego, donde sigue el dedo y tiene tres botones de acción propios (saltar, bailar, rugir, despegar…). *Unir puntos*: 13 figuras de hasta 20 puntos, dinosaurio incluido. *Colorear*: 10 dibujos (el niño o la niña, dinosaurios, mandalas…) con brocha o bote de pintura |
-| **Nube** | Una gatita a la que se le arrastran los regalos que se ganan al dibujar: come, juega, baila, vuela, toca música o se va a dormir |
+| **Nube** | Una gatita a la que se le arrastran los regalos que se ganan jugando. Hay 47, y con cada uno hace algo: come, baila, viaja en tren, despega en cohete, cambia de color, se convierte en rana… |
 
-Cada acierto da una estrella, y cada 5 estrellas se consigue una pegatina para el álbum. Equivocarse no quita estrellas: solo da una pista.
+Cada acierto da una estrella, y cada 5 estrellas se consigue un regalo para Nube. Al terminar un dibujo también se gana uno. Equivocarse no quita estrellas: solo da una pista.
 
 ## Zona de padres
 

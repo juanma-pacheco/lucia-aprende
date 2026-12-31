@@ -4,7 +4,7 @@
 
 *Lucía aprende* ("Lucía learns") is a free web app that helps children of around 3 learn to read in Spanish. Everything is spoken aloud, so they don't need to be able to read to play. The app itself is entirely in Spanish.
 
-When it opens, you choose who is playing: **Lucía** or **Lucas**. Each has their own drawing, name and progress (stars, stickers, gifts and coloured pictures). To switch player, tap their drawing on the home screen.
+When it opens, you choose who is playing: **Lucía** or **Lucas**. Each has their own drawing, name and progress (stars, gifts and coloured pictures). To switch player, tap their drawing on the home screen.
 
 It is a single `index.html` file written in plain HTML, CSS and JavaScript: no frameworks, no dependencies and no build step.
 
@@ -23,9 +23,9 @@ It is a single `index.html` file written in plain HTML, CSS and JavaScript: no f
 | **Colores y formas** (Colours and shapes) | Ten colours and five shapes |
 | **Memoria** (Memory) | Matching pairs of letters, numbers or 8 kinds of dinosaur, at three levels |
 | **Dibujar** (Drawing) | *Magic drawing*: pick one of 14 pictures (cat, dog, rabbit, unicorn, two dinosaurs, turtle, owl, butterfly, fish, octopus, car, rocket and helicopter) and trace it part by part. Your own drawing then comes to life on a play screen, where it follows your finger and has three action buttons of its own (jump, dance, roar, take off…). *Join the dots*: 13 figures with up to 20 dots, including a dinosaur. *Colouring*: 10 pictures (the child, dinosaurs, mandalas…) with a brush or paint bucket |
-| **Nube** | A kitten who receives the gifts earned by drawing. Drag one to her and she eats, plays, dances, flies, makes music or goes to sleep |
+| **Nube** | A kitten who receives the gifts earned by playing. There are 47, and dragging one to her sets off a reaction: she eats, dances, rides a train, blasts off in a rocket, changes colour, turns into a frog… |
 
-Each correct answer earns a star, and every 5 stars unlock a sticker for the album. Mistakes never take stars away; they only give a hint.
+Each correct answer earns a star, and every 5 stars unlock a gift for Nube. Finishing a drawing earns one too. Mistakes never take stars away; they only give a hint.
 
 ## Parents' area
 
